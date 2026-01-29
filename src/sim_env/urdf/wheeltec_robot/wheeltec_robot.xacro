@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="wheeltec_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find sim_env)/urdf/wheeltec_robot/wheeltec_robot.urdf.xacro"/>
+  <xacro:include filename="$(find sim_env)/urdf/wheeltec_robot/wheeltec_robot.gazebo.xacro"/>
+</robot>
